@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurant Website</title>
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .hero {
+      background-image: url("https://thumbs.dreamstime.com/b/abstract-restaurant-ambiance-wooden-table-bokeh-blurred-background-generative-ai-design-instagram-facebook-wall-painting-325284118.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      color: white;
+    }
+
+    .hero-overlay {
+      background: rgba(233, 14, 14, 0.6);
+      height: 100%;
+    }
+
+    .menu-img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card {
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!--  Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">NK Foodies Hub</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--  Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay d-flex align-items-center">
+      <div class="container text-center">
+        <h1 class="display-4 fw-bold ">Delicious Food</h1>
+
+        <p class="lead">Fresh • Tasty • Quality</p>
+        <a href="#menu" class="btn btn-warning btn-lg">View Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!--  Menu Section -->
+  <section id="menu" class="container my-5">
+    <h2 style="color: blue;text-align: center;font-size: 50px;">Our Menu</h2>
+    <div class="row">
+
+      <h1 style="font-size: 30px;">VEG STARTER</h1>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHJIfFAjPcUc-ZGPqYHZ46Zy9Znhig-XBlA&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Veg manchurian</h5>
+            <p>Cheesy & delicious</p>
+            <p class="fw-bold">₹219</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://sixhungryfeet.com/wp-content/uploads/2022/08/Paneer-Manchurian-7-1.jpg"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Paneer Manchurian</h5>
+            <p>Juicy & crispy</p>
+            <p class="fw-bold">₹249</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt-bzwvmnY08um3vh02MpvSYVfJ6eWx7e8Og&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Panner 65</h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹269</p>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSran6-17NPCfEQisBnQnhKikBtuUd6gOt7fA&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Veg 65</h5>
+            <p>yummy & spicy</p>
+            <p class="fw-bold">₹219</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh32l_8NdfJnoXbES8H9JQTVkCdGQpDEAkvw&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Aloo tikki</h5>
+            <p>Creamy & testy</p>
+            <p class="fw-bold">₹219</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7fi36UoYHi2SqHSXikrbsalRiGFGkCEIHDw&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Samosa</h5>
+            <p>Crispy fried pastries</p>
+            <p class="fw-bold">₹50</p>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <h1 style="font-size: 30px;">NON -VEG STARTER</h1>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://www.licious.in/blog/wp-content/uploads/2022/08/Shutterstock_1237679371.jpg"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Chickken chilly</h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹269</p>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVql4pLJlLY_GptnwLNbBz9vLSh2ieFSTYMQ&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Chicken manchurian</h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹269</p>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://myfoodstory.com/wp-content/uploads/2021/05/Chicken-65-Spicy-Crispy-3.jpg"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Chicken 65</h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹269</p>
+          </div>
+        </div>
+      </div>
+
+      <hr>
+
+      <h1 style="font-size: 30px;">SANDWICH</h1>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhL96Y2nXKN9Pp8ADMSrk-Uw6RfkHL00dQWw&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Paneer tikka </h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹169</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://www.vietworldkitchen.com/wp-content/uploads/2022/04/bombay-sandwich-tall3-768x1024.jpg"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Bombay grilled</h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹149</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmSQdwM_Xw1R1H0h98ta6x_7Cy8H4FIKZhmQ&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Tuna sandwich </h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹210</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2024/07/grilled-chicken-sandwich-recipe.jpg"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Chikken sandwich </h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹180</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9O89c1QsetQ29b-5eFSDuqRf136vCsYWGfg&s"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Peanut butter nutella </h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹169</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img
+            src="https://www.dukeshill.co.uk/cdn/shop/articles/20240725081844-chicken-20bacon-20club-20sandwich-20main-20landscape.jpg?v=1763654400"
+            class="menu-img card-img-top">
+          <div class="card-body text-center">
+            <h5>Club sandwich</h5>
+            <p>Creamy & spicy</p>
+            <p class="fw-bold">₹149</p>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-dark py-5">
+    <div class="container text-center">
+      <h2 style="color: rgb(238, 238, 243);">About Us</h2>
+      <p style="color: aliceblue;">
+        NK Foodies Hub is a modern restaurant serving fresh and tasty food.
+        We believe in quality ingredients and great customer experience.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container my-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <input type="text" class="form-control mb-3" placeholder="Your Name">
+          <input type="email" class="form-control mb-3" placeholder="Your Email">
+          <textarea class="form-control mb-3" placeholder="Message"></textarea>
+          <button class="btn btn-dark w-100">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color: blue;color: aliceblue;text-align: center;">
+    @NK Foodies Hub | Restaurant Website
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
